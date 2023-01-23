@@ -14,7 +14,13 @@
 - Tests have no knowledge of target systems/networks, simulate what an attacker would do 
 
 ## Reconnaissance
-- Identify targets, no interaction yet, active vs passive (OSINT - passive, interacting with target - active)
+- Identify targets, no interaction yet, active vs passive 
+
+- (OSINT - passive, interacting with target - active)
+
+- Passive reconnaissance is a hacking technique in which an attacker attempts to collect information about a target system without actively interacting with the system. This is done through collection of publicized data. 
+
+- Some tools that can be used for passive reconnaissance can include search engines such as Google and Shodan, as well as many different types of scanners such as Nmap
 
 ## Scanning
 - Scan for live hosts, identify potential vulnerabilities
