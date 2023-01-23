@@ -21,3 +21,9 @@
 
 ## Exploitation
 - Attempt to exploit vulnerabilities found in scanning
+
+## Post-Exploitation & Maintaining Access
+- Maintain persistence, pivot, escalate privileges
+
+## Reporting
+- Difference between attackers and testers
