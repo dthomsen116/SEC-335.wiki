@@ -12,7 +12,7 @@ Listed below. Steps described include the commands used as well as the descripti
 
 - `nmap`
 
-> refer to : [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#useful-commands)
+> refer to : [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#nmap)
 
 
 
@@ -35,7 +35,7 @@ Listed below. Steps described include the commands used as well as the descripti
 
 3. Enable Remote Desktop Services on the Windows machine then do an nmap scan for the rdp/tcp port. 
 
-4. Using additional NMAP commands, alter the nmap scan. (All tags have been listed here: [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#useful-commands))
+4. Using additional NMAP commands, alter the nmap scan. (All tags have been listed here: [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#nmap))
 
 > - Add the -sV flag to your previous nmap scan
 
