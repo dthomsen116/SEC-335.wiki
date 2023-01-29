@@ -12,6 +12,20 @@ Listed below. Steps described include the commands used as well as the descripti
 
 - `nmap`
 
+tags used: 
+
+- -Pn
+
+> Treats all hosts as online and skips the host discovery
+
+- -p
+
+> Specifies port number/range
+
+[NMAP man](https://linux.die.net/man/1/nmap)
+
+
+
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
@@ -37,20 +51,13 @@ Listed below. Steps described include the commands used as well as the descripti
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-- Had problems regarding syntax
+N/A
 
-- Had problems regarding tags
-
-> Both syntax and tag issues were related. Common issue was improper tag/variable placement. 
-
-- Had problems fine-tuning the sweep.txt files
-
-> ran into issues with the cut command where the ip list would return perfectly _except for a small colon after the ips..._ (i.e. `10.0.5.16:` )
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-Much of these were solved simply through the man pages cited, as well as trial and error. The colon issue was resolved simply with an additional cut command.
+N/A
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
