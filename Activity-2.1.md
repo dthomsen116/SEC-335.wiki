@@ -105,12 +105,20 @@ _**SOURCES:**_
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-Mainly just ran into problems with syntax as well as finding the proper tags. Another difficult part was cutting it away to just be an ip list but after much trial and error - it was solved.
+- Had problems regarding syntax
+
+- Had problems regarding tags
+
+> Both syntax and tag issues were related. Common issue was improper tag/variable placement. 
+
+- Had problems fine-tuning the sweep.txt files
+
+> ran into issues with the cut command where the ip list would return perfectly _except for a small colon after the ips..._ (i.e. `10.0.5.16:` )
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+Much of these were solved simply through the man pages cited, as well as trial and error. The colon issue was resolved simply with an additional cut command.
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
