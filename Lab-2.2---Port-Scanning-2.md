@@ -2,7 +2,7 @@
 
 ## Stated Goal of the Assignment
 
-You will not always have tools on target, so a few other methods using native commands will also be introduced.
+Expand on the Lab 2.1
 
 
 ## Useful Commands 
@@ -19,22 +19,42 @@ Listed below. Steps described include the commands used as well as the descripti
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
-1. On the Kali Box, open wire shark and execute an echo command to capture and tear down the TCP handshake.
+1. Config a new Windows box to have the same ip range as the kali box
 
-> Done simply by opening a Wireshark capture with a filter for port 80/tcp.
+2. To compare the traffic that both boxes make on the network, a series of tests is done. 
 
-> Then executing `bash -c "echo >/dev/tcp/[ip]/80"`
+> - Ping Windows from Kali (Fails) 
 
-2. The next step was to expand on this command by scaling it up. The first step was to create a list of target hosts (mytargets.txt) to scan, as well as a list of ports to scan (mytcppports.txt). Then using a bash script that was provided, the goal was to enhance it and execute it on the targets.
+> - Ping Kali from Windows (Succeeds)
 
-![image](https://user-images.githubusercontent.com/71229951/215354525-b33348a1-f3d2-4bd6-a201-b477ed37f40b.png)
+> - Wireshark capture with a filter of the windows machine's ip
 
-3. The next portion of the lab goes over NMAP and important tags and commands for NMAP. All of these are listed in the [#useful-commands](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1/#useful-commands)
+> - nmap against tcp/9999
 
-> The file /dev/tcp/[host]/[port] is handled by bash exclusively, so you wont be able to see it in the kernel. Bash handels all its operations within the file /dev/tcp/[host]/[port] and writing to the file allows a TCP connection.
+> - Find the ARP request in the wireshark capture
 
-> Source: https://andreafortuna.org/2021/03/06/some-useful-tips-about-dev-tcp/#references
+3. Enable Remote Desktop Services on the Windows machine then do an nmap scan for the rdp/tcp port. 
 
+4. Using additional NMAP commands, alter the nmap scan. (All tags have been listed here: [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#useful-commands))
+
+> - Add the -sV flag to your previous nmap scan
+
+> - Replace -sV with -A to attempt to derive more information on the host and exposed service.
+
+> - Run an nmap scan against your windows 10 system.  Only target tcp ports 1-6000.
+
+
+5. Open more ports on the windows machine by turning on network discovery as well as file and printer sharing. 
+
+6. Rescan using additional tags and alter the scan a few times.
+
+> - Rescan ports 1-6000
+
+> Should see three more ports
+
+> - Run a version scan against only the ports exposed above
+
+> - Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan
 
 
 
