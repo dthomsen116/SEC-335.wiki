@@ -10,7 +10,7 @@ Expand on the Lab 2.1
 
 Listed below. Steps described include the commands used as well as the descriptions. 
 
-- `nmap`
+ `nmap`
 
 > refer to : [Lab 2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1#nmap)
 
