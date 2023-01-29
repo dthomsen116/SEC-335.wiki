@@ -17,4 +17,5 @@ This course covers materials related to ethical hacking. The materials are inten
 | Date | Assignment | Link |
 | ------------- | ------------- | ------------- |
 | 1-16 | Notes Week 1 |  [Notes1](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes)  |
-| 1-23  | Notes Week 2  |    |
+| 1-23  | Notes Week 2  |  [Notes2](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-2)  |
+| 1-30  | Notes Week 3  |  [Notes3](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-3)  |
