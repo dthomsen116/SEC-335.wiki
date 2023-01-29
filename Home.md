@@ -1,5 +1,18 @@
 Welcome to the SEC-335 home landing page!
 
 
-
+# Forewarning
 This course covers materials related to ethical hacking. The materials are intended for educational and research purposes only and should not be used for malicious purposes or to cause harm to anyone or anything.
+
+# Directory
+| Date | Assignment | Link |
+| ------------- | ------------- | ------------- |
+| 1-16 | Activity 1.1 - Ethical Hacking Discussion Activity | [1.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-1.1) |
+| 1-29 | Activity 2.1 - Host Discovery | [2.1a](https://github.com/dthomsen116/SEC-335/wiki/Activity-2.1) |
+| 1-29 | Lab 2.1 - Port Scanning 1 | [2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1) |
+| 1-29 | Lab 2.2 - Port Scanning 2 | [2.2](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.2---Port-Scanning-2) |
+
+## Notes
+| Date | Assignment | Link |
+| 1-16 | Notes Week 1 |  [Notes1](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes)  |
+| 1-23  | Notes Week 2  |    |
