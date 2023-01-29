@@ -10,14 +10,6 @@ You will not always have tools on target, so a few other methods using native co
 
 Listed below. Steps described include the commands used as well as the descriptions. 
 
-- `bash`
-
-> useful tags:
-
-> - ``
-
-- `fping`
-
 - `nmap`
 
 ## Steps from the Process
@@ -34,6 +26,11 @@ Listed below. Steps described include the commands used as well as the descripti
 ![image](https://user-images.githubusercontent.com/71229951/215354525-b33348a1-f3d2-4bd6-a201-b477ed37f40b.png)
 
 3. The next portion of the lab goes over NMAP and important tags and commands for NMAP. All of these are listed in the [#useful-commands](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1/#useful-commands)
+
+> The file /dev/tcp/[host]/[port] is handled by bash exclusively, so you wont be able to see it in the kernel. Bash handels all its operations within the file /dev/tcp/[host]/[port] and writing to the file allows a TCP connection.
+
+> Source: https://andreafortuna.org/2021/03/06/some-useful-tips-about-dev-tcp/#references
+
 
 
 
