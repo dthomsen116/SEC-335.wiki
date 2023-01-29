@@ -22,6 +22,24 @@ tags used:
 
 > Specifies port number/range
 
+- -sV
+
+> Check the open ports to determine service/version info running on the port
+
+- -A
+
+> Aggressive Scan allows for more in depth and advanced scans
+
+- -sC
+
+> performs a script scan
+
+- -sT
+
+> TCP connect scan
+
+
+
 [NMAP man](https://linux.die.net/man/1/nmap)
 
 
