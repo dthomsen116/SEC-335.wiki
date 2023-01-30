@@ -18,7 +18,9 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 ![image](https://user-images.githubusercontent.com/71229951/215616375-c0d1bd25-62f5-4b16-b332-a078fb36cbfd.png)
 
-2.
+2. Connect your Kali box to git and push the files that are being worked on
+
+3. Write a new script (dns-resolver.sh) that takes a network prefix and a specific dns server in which to perform a lookup
 
 
 ## Troubles Encountered
