@@ -28,17 +28,19 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 1. In Deliverable 6 (pictured below), I was not able to figure out why my scan was not working. After many attempts of changing tags, commands, etc., I had realized I typed in the wrong dns address.
 
-![image](https://user-images.githubusercontent.com/71229951/216480297-54c85ddc-fd69-4694-94f6-32419265358e.png)
+- ![image](https://user-images.githubusercontent.com/71229951/216480297-54c85ddc-fd69-4694-94f6-32419265358e.png)
 
 2. For deliverable 7, I am having issues with correcting the command to only include the IPS. Picture and progress below.
 
-![image](https://user-images.githubusercontent.com/71229951/216486055-00f7e9e8-0ad3-4ce4-8dee-88318902b549.png)
+- ![image](https://user-images.githubusercontent.com/71229951/216486055-00f7e9e8-0ad3-4ce4-8dee-88318902b549.png)
 
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+- ![image](https://user-images.githubusercontent.com/71229951/216840775-69d6ee8b-997a-47b0-bddb-33ee43889c29.png)
+
+> I had the `grep -E` field incorrect and I have it rewritten here.  
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
