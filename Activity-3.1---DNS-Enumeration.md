@@ -22,6 +22,22 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 3. Write a new script (dns-resolver.sh) that takes a network prefix and a specific dns server in which to perform a lookup
 
+4. Using Nmap Find DNS Servers but:
+
+> skip host discovery
+
+> use a grepable output to send results to dns-servers2.txt
+
+> only scan for a single tcp port across 10.0.5.0/24
+
+> only report "open" ports
+
+> see if you can use a bash 1 or 2 liner to list the unique IP addresses that respond to DNS loo4. Using Nmap Find DNS Servers but:
+
+> ![image](https://user-images.githubusercontent.com/71229951/216847972-103da9bd-57d4-48c1-85ce-47dc566cb435.png)
+
+5. Use Grep/Cut/Etc to format the output
+
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
