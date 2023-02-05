@@ -2,66 +2,38 @@
 
 ## Stated Goal of the Assignment
 
-You will not always have tools on target, so a few other methods using native commands will also be introduced.
+We don't always have a Kali box handy when we are trying to get information on a target, we can also scan laterally using a system we have targeted and exploited. 
 
 
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
 
-Listed below. Steps described include the commands used as well as the descriptions. 
+- `Resolve-DnsName`
 
-### `nmap`
-
-tags used: 
-
-- -Pn
-
-> Treats all hosts as online and skips the host discovery
-
-- -p
-
-> Specifies port number/range
-
-- -sV
-
-> Check the open ports to determine service/version info running on the port
-
-- -A
-
-> Aggressive Scan allows for more in depth and advanced scans
-
-- -sC
-
-> performs a script scan
-
-- -sT
-
-> TCP connect scan
-
-
-
-[NMAP man](https://linux.die.net/man/1/nmap)
-
+> Scans a network using the DNS server to gather Host information. 
 
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
-1. On the Kali Box, open wire shark and execute an echo command to capture and tear down the TCP handshake.
+1. Given the following snippit of code, extend the one liner by creating a powershell script that takes a network prefix, the dns server to use 
 
-> Done simply by opening a Wireshark capture with a filter for port 80/tcp.
+> Snippit: `Resolve-DnsName -DnsOnly 192.168.3.100 -Server 192.168.4.4 -ErrorAction Ignore`
 
-> Then executing `bash -c "echo >/dev/tcp/[ip]/80"`
+2. There were a few steps in order to answer these criteria:
 
-2. The next step was to expand on this command by scaling it up. The first step was to create a list of target hosts (mytargets.txt) to scan, as well as a list of ports to scan (mytcppports.txt). Then using a bash script that was provided, the goal was to enhance it and execute it on the targets.
+- Takes a network prefix, done using params
 
-![image](https://user-images.githubusercontent.com/71229951/215354525-b33348a1-f3d2-4bd6-a201-b477ed37f40b.png)
+- Takes the dns server, done using params
 
-3. The next portion of the lab goes over NMAP and important tags and commands for NMAP. All of these are listed in the [#useful-commands](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1/#useful-commands)
+- Host Id is set by using a range
 
-> The file /dev/tcp/[host]/[port] is handled by bash exclusively, so you wont be able to see it in the kernel. Bash handels all its operations within the file /dev/tcp/[host]/[port] and writing to the file allows a TCP connection.
+- The full IP used for the command is the `$network` var + the `$hostid`
 
-> Source: https://andreafortuna.org/2021/03/06/some-useful-tips-about-dev-tcp/#references
+3. Formatting was one of the largest issues I ran into. 
+
+- I was unable to format the individual Host Addresses, but was able to format the output to only include the Name and HostName.
+
 
 
 
@@ -69,8 +41,12 @@ tags used:
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-![image](https://user-images.githubusercontent.com/71229951/216838958-57f75af9-8af2-47a6-bb2c-1cf16e345848.png)
+- ![image](https://user-images.githubusercontent.com/71229951/216838958-57f75af9-8af2-47a6-bb2c-1cf16e345848.png)
 
+
+- I was unable to properly format the file to look like:
+
+> "IP HostName"
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
@@ -78,7 +54,9 @@ tags used:
 N/A
 
 ## Further Questions
+
+
 **List out any questions that arose while working on the assignment.**
 
-N/A
+How can I properly format this output in order to fulfill the deliverable properly?
 
