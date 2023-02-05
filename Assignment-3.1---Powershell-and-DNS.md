@@ -12,6 +12,11 @@ We don't always have a Kali box handy when we are trying to get information on a
 
 > Scans a network using the DNS server to gather Host information. 
 
+- [Script (Rough-Draft/First Attempt) Link](https://github.com/dthomsen116/SEC-335/blob/main/Week%203/dns-resolver.ps1)
+
+- [Script Link](https://github.com/dthomsen116/SEC-335/blob/main/Week%203/dns-resolver2.ps1)
+
+
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
