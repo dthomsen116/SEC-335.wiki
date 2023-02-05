@@ -17,7 +17,7 @@
 
 
 ## Troubles Encountered
-**List out any issues that were encountered while working on the assignment. **
+**List out any issues that were encountered while working on the assignment.**
 
 
 
