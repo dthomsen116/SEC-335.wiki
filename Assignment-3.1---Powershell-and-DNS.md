@@ -56,7 +56,7 @@ We don't always have a Kali box handy when we are trying to get information on a
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+- `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
 
 ## Further Questions
 
