@@ -42,6 +42,8 @@ tags used:
 
 [NMAP man](https://linux.die.net/man/1/nmap)
 
+[Another Nmap Man](https://nmap.org/book/man-nse.html)
+
 
 
 ## Steps from the Process
