@@ -8,7 +8,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | Date | Assignment | Link |
 | ------------- | ------------- | ------------- |
 | 1-16 | Activity 1.1 - Ethical Hacking Discussion Activity | [1.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-1.1) |
-| 1-29 | Activity 2.1 - Host Discovery | [2.1a](https://github.com/dthomsen116/SEC-335/wiki/Activity-2.1) |
+| 1-29 | Activity 2.1 - Host Discovery | [2.1a](https://github.com/dthomsen116/SEC-335/wiki/Activity-2.1-(NMAP) |
 | 1-29 | Lab 2.1 - Port Scanning 1 (NMAP) | [2.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.1---Port-Scanning-1) |
 | 1-29 | Lab 2.2 - Port Scanning 2 | [2.2](https://github.com/dthomsen116/SEC-335/wiki/Lab-2.2---Port-Scanning-2) |
 | 1-30 | Activity 3.1 - DNS Enumeration | [3.1a](https://github.com/dthomsen116/SEC-335/wiki/Activity-3.1---DNS-Enumeration) |
