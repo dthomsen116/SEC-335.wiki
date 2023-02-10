@@ -14,6 +14,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 1-30 | Activity 3.1 - DNS Enumeration | [3.1a](https://github.com/dthomsen116/SEC-335/wiki/Activity-3.1---DNS-Enumeration) |
 | 2-5 | Assignment 3.1 - PowerShell and DNS | [3.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-3.1---PowerShell-and-DNS)
 | 2-5 | Assignment 3.2 - DNS uses TCP and UDP | [3.2](https://github.com/dthomsen116/SEC-335/wiki/Assignment-3.2---DNS-uses-TCP-and-UDP) |
+| 2-9 | Assignment 4.1 Exploiting Cupcake Issues | [4.1](https://github.com/dthomsen116/SEC-335/wiki/4.1-Exploiting-Cupcake-Issues) |
 
 ## Notes
 
