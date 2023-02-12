@@ -29,7 +29,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
 | Activity 2.1 - Host Discovery | [LabDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Host%20Discovery.pdf) | [SubDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Host%20Discovery.pdf) |
-| Lab 2.1 - Port Scanning 1 (NMAP) | [LabDoc2.1b](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Port%20Scanning%201.pdf) | [SubDoc2.1b](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Port%20Scanning%201.pdf) |
+| Lab 2.1 - Port Scanning 1 (NMAP) | [LabDoc2.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Port%20Scanning%201.pdf) | [SubDoc2.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Port%20Scanning%201.pdf) |
 | Lab 2.2 - Port Scanning 2 | [LabDoc2.2](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.2%20-%20Port%20Scanning%202.pdf) | [SubDoc2.2](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.2%20-%20Port%20Scanning%202.pdf) |
 | Activity 3.1 - DNS Enumeration | [LabDoc3.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.1%20-%20DNS%20Enumeration.pdf) | [SubDoc3.1a](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20DNS%20Enumeration.pdf) |
 | Assignment 3.1 - PowerShell and DNS | [LabDoc3.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.1%20-%20PowerShell%20and%20DNS.pdf) | [SubDoc3.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20PowerShell%20and%20DNS.pdf) |
