@@ -10,7 +10,7 @@ LabDocLinks = (https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%
 SubDocLinks = (https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Host%20Discovery.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Port%20Scanning%201.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.2%20-%20Port%20Scanning%202.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20DNS%20Enumeration.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20PowerShell%20and%20DNS.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.2%20-%20DNS%20Uses%20both%20UDP%20and%20TCP.pdf,https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_4.1%20-%20Exploiting%20Cupcake%20Issues.pdf)
 
 
-```
+{'''}
 # Labs and Submission Documents
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
@@ -21,7 +21,8 @@ SubDocLinks = (https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_
 | Assignment 3.1 - PowerShell and DNS | [3.1]() | []() |
 | Assignment 3.2 - DNS uses TCP and UDP | [3.2]() | []() |
 | Assignment 4.1 Exploiting Cupcake Issues | [4.1]() | []() |
-```
+{'''}
+
 ```
 
 ## Output
