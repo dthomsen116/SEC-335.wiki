@@ -18,7 +18,6 @@ This course covers materials related to ethical hacking. The materials are inten
 | 2-11 | Assignment 4.2 "Hacking" Laws | [4.2](https://github.com/dthomsen116/SEC-335/wiki/Assignment-4.2---Hacking-Laws) |
 
 # Notes
-
 | Date | Assignment | Link |
 | ------------- | ------------- | ------------- |
 | 1-16 | Notes Week 1 |  [Notes 1](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes)  |
@@ -26,6 +25,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 1-30  | Notes Week 3  |  [Notes 3](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-3)  |
 | 2-6  | Notes Week 4  |  [Notes 4](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-4)  |
 
+# Lab and Submission Docs
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
 | Activity 2.1 - Host Discovery | [LabDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Host%20Discovery.pdf) | [SubDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Host%20Discovery.pdf) |
