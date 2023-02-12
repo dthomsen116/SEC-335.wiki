@@ -1,5 +1,7 @@
 # This table was generated using an AI prompt after making a similar one for SEC-350 that took longer than expected. The prompt I used is below:
 
+## Source: https://platform.openai.com/playground
+
 ## Input
 ```
 I am going to give you two different inputs: LabDocLinks, SubDocLinks. Please format the table ahead (contained within ```) to have LabDocLinks in the corresponding Lab Doc section. Please format the table to have the SubDocLinks in the corresponding Submission Doc section. Please include the tag "[LabDoc(assignment number)]" or "[SubDoc(assignment number)]" before the corresponding link. A correct line in the table will look similar to : "| Activity 2.1 - Host Discovery | [LabDoc2.1a](LabDocLinks) | [SubDoc2.1a](SubDocLinks) |"
