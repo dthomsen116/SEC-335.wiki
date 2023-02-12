@@ -22,13 +22,11 @@ SubDocLinks = (https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_
 | Assignment 3.2 - DNS uses TCP and UDP | [3.2]() | []() |
 | Assignment 4.1 Exploiting Cupcake Issues | [4.1]() | []() |
 ```
-
 ```
 
 ## Output
 
 ```
-
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
 | Activity 2.1 - Host Discovery | [LabDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Host%20Discovery.pdf) | [SubDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Host%20Discovery.pdf) |
@@ -38,5 +36,4 @@ SubDocLinks = (https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_
 | Assignment 3.1 - PowerShell and DNS | [LabDoc3.1b](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.1%20-%20PowerShell%20and%20DNS.pdf) | [SubDoc3.1b](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20PowerShell%20and%20DNS.pdf) |
 | Assignment 3.2 - DNS uses TCP and UDP | [LabDoc3.2](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.2%20-%20DNS%20Uses%20both%20UDP%20and%20TCP.pdf) | [SubDoc3.2](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.2%20-%20DNS%20Uses%20both%20UDP%20and%20TCP.pdf) |
 | Assignment 4.1 Exploiting Cupcake Issues | [LabDoc4.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/4.1%20-%20Exploiting%20Cupcake%20Issues.pdf) | [SubDoc4.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_4.1%20-%20Exploiting%20Cupcake%20Issues.pdf) |
-
 ```
