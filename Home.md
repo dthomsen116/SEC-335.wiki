@@ -25,7 +25,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 1-30  | Notes Week 3  |  [Notes 3](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-3)  |
 | 2-6  | Notes Week 4  |  [Notes 4](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-4)  |
 
-# Lab and Submission Docs
+# [Lab and Submission Docs](https://github.com/dthomsen116/SEC-335/wiki/fun_fact)
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
 | Activity 2.1 - Host Discovery | [LabDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/2.1%20-%20Host%20Discovery.pdf) | [SubDoc2.1a](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_2.1%20-%20Host%20Discovery.pdf) |
