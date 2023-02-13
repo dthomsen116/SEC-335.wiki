@@ -26,7 +26,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 1-23  | Notes Week 2  |  [Notes 2](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-2)  |
 | 1-30  | Notes Week 3  |  [Notes 3](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-3)  |
 | 2-6  | Notes Week 4  |  [Notes 4](https://github.com/dthomsen116/SEC-335/blob/main/Week%204/Notes%204.pdf)  |
-| 2-13  | Notes Week 5  |  [Notes 4]()  |
+| 2-13  | Notes Week 5  |  [Notes 5](https://github.com/dthomsen116/SEC-335/blob/main/Week%205/Notes%205.pdf)  |
 
 # [Lab and Submission Docs](https://github.com/dthomsen116/SEC-335/wiki/fun-fact)
 | Assignment | Lab Doc | Submission Doc
