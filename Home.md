@@ -16,6 +16,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 2-5 | Assignment 3.2 - DNS uses TCP and UDP | [3.2](https://github.com/dthomsen116/SEC-335/wiki/Assignment-3.2---DNS-uses-TCP-and-UDP) |
 | 2-9 | Assignment 4.1 Exploiting Cupcake Issues | [4.1](https://github.com/dthomsen116/SEC-335/wiki/4.1-Exploiting-Cupcake-Issues) |
 | 2-11 | Assignment 4.2 "Hacking" Laws | [4.2](https://github.com/dthomsen116/SEC-335/wiki/Assignment-4.2---Hacking-Laws) |
+| 2-13 | Assignment 5.1 - Breaking into Kali | [5.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-5.1---Breaking-into-Kali) |
 
 # Notes
 | Date | Assignment | Link |
@@ -24,6 +25,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 1-23  | Notes Week 2  |  [Notes 2](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-2)  |
 | 1-30  | Notes Week 3  |  [Notes 3](https://github.com/dthomsen116/SEC-335/wiki/Eth-Hack-Notes-3)  |
 | 2-6  | Notes Week 4  |  [Notes 4](https://github.com/dthomsen116/SEC-335/blob/main/Week%204/Notes%204.pdf)  |
+| 2-13  | Notes Week 5  |  [Notes 4]()  |
 
 # [Lab and Submission Docs](https://github.com/dthomsen116/SEC-335/wiki/fun-fact)
 | Assignment | Lab Doc | Submission Doc
