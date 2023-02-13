@@ -9,7 +9,7 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
  
-
+ - [nslookup](https://linux.die.net/man/1/nslookup)
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
