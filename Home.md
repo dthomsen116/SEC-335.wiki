@@ -38,5 +38,6 @@ This course covers materials related to ethical hacking. The materials are inten
 | Assignment 3.1 - PowerShell and DNS | [LabDoc3.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.1%20-%20PowerShell%20and%20DNS.pdf) | [SubDoc3.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.1%20-%20PowerShell%20and%20DNS.pdf) |
 | Assignment 3.2 - DNS uses TCP and UDP | [LabDoc3.2](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/3.2%20-%20DNS%20Uses%20both%20UDP%20and%20TCP.pdf) | [SubDoc3.2](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_3.2%20-%20DNS%20Uses%20both%20UDP%20and%20TCP.pdf) |
 | Assignment 4.1 Exploiting Cupcake Issues | [LabDoc4.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/4.1%20-%20Exploiting%20Cupcake%20Issues.pdf) | [SubDoc4.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_4.1%20-%20Exploiting%20Cupcake%20Issues.pdf) |
-
+| Assignment 5.1 - Breaking into Kali | [LabDoc5.1a](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/5.1%20-%20Breaking%20into%20Kali.pdf) | [SubDoc5.1a]() |
+| Lab 5.1 - Password Guessing | [LabDoc5.1](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/5.1%20-%20Password%20Guessing.pdf) | [SubDoc5.1]() |
 
