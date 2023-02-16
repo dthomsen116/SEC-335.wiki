@@ -13,6 +13,8 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
  
  - [dirb](https://www.kali.org/tools/dirb/)
 
+ - [cewl](https://manpages.org/cewl)
+
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
@@ -22,7 +24,7 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
-N/A
+ - Finding all of the tags for the rsmangler command 
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
