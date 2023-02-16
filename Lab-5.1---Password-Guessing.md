@@ -9,11 +9,31 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
  
- - [nslookup](https://linux.die.net/man/1/nslookup)
- 
- - [dirb](https://www.kali.org/tools/dirb/)
+### [rsmangler](https://www.kali.org/tools/rsmangler/)
 
- - [cewl](https://manpages.org/cewl)
+ - All options are on by default, and will be turned off with the use of additional tags
+ 
+### [dirb](https://www.kali.org/tools/dirb/)
+
+ - Scan the web server for directories using a dictionary file
+
+### [cewl](https://www.kali.org/tools/cewl/)
+
+ - Custom word list creator by crawling a webpage.
+
+### [hydra](https://www.kali.org/tools/hydra/)
+
+ - `-s` = port
+
+ - `-f` = finish if success
+
+ - `-l` = username
+
+ - `-P` = password file
+
+ >  _"-p PASS  or -P FILE  try password PASS, or load several passwords from FILE"_
+
+
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
