@@ -46,10 +46,12 @@ Last week, during an exploit demonstration, we performed a hydra attack against 
 
  - Finding all of the tags for the rsmangler command 
 
+ - Figuring out the difference between `-p` and `-P`
+
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+ - The tags for the rsmangler commands had caused some confusion until I had realized that the tags are the options being turned off, whereas all options are automatically on by default. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
