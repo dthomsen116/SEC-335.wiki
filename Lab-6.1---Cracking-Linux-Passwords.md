@@ -13,6 +13,9 @@
 
 ### [Helpful guide](https://erev0s.com/blog/cracking-etcshadow-john/)
 
+### [sha512_crypt](https://passlib.readthedocs.io/en/stable/lib/passlib.hash.sha512_crypt.html)
+
+### [Hashcat ManPage](https://manpages.org/hashcat)
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
@@ -21,7 +24,10 @@
 
 - As root, dump the last 3 entries in the /etc/shadow file to the terminal using tail. 
 
-- unshadow the shadow.txt using the john tool.
+- unshadow the shadow.txt then crack the new file using john. 
+
+![image](https://user-images.githubusercontent.com/71229951/223596288-05da52b0-d2e8-4820-8e11-6fb4eb5bba48.png)
+
 
 > ```
 > john --wordlist=/usr/share/wordlists/rockyou.txt  unshadowed.txt 
