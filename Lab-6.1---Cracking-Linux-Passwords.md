@@ -33,20 +33,22 @@
 > john --wordlist=/usr/share/wordlists/rockyou.txt  unshadowed.txt 
 > ```
 
+- use python to crack the hashes then use hashcat
 
+## [Submission]()
+
+## [Lab Doc]()
 
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
- - Finding all of the tags for the rsmangler command 
-
- - Figuring out the difference between `-p` and `-P`
+- The VM that we had been using in class was running john was very slow
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
- - The tags for the rsmangler commands had caused some confusion until I had realized that the tags are the options being turned off, whereas all options are automatically on by default. 
+ - Locally hosted VM. It took 15 minutes rather than 4 hours. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
