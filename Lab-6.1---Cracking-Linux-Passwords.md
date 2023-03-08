@@ -2,41 +2,30 @@
 
 ## Stated Goal of the Assignment
 
-Last week, during an exploit demonstration, we performed a hydra attack against the samwise account on cupcake.  This week, we will extend this sort of informed guessing attack against another target.  Trying to acquire easy to guess usernames/passwords is often the first step in the exploitation stage.  This is different from brute-force attempts which can be very processor-intensive, take a very long time and may not yield results. 
+💡Ok, we've exhausted our password guessing tricks and now we need to see what we can do to derive passwords from hashes that we have recovered from an exploited system.  There are several tools we can use.  This lab will continue our adventures against bios.shire.local 
 
 
 
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
  
-### [rsmangler](https://www.kali.org/tools/rsmangler/)
+### [John the Ripper](https://manpages.ubuntu.com/manpages/focal/en/man8/john.8.html)
 
- - All options are on by default, and will be turned off with the use of additional tags
- 
-### [dirb](https://www.kali.org/tools/dirb/)
-
- - Scan the web server for directories using a dictionary file
-
-### [cewl](https://www.kali.org/tools/cewl/)
-
- - Custom word list creator by crawling a webpage.
-
-### [hydra](https://www.kali.org/tools/hydra/)
-
- - `-s` = port
-
- - `-f` = finish if success
-
- - `-l` = username
-
- - `-P` = password file
-
- >  _"-p PASS  or -P FILE  try password PASS, or load several passwords from FILE"_
-
+### [Helpful guide](https://erev0s.com/blog/cracking-etcshadow-john/)
 
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
+
+- dump the last 3 entries in /etc/passwd file to the terminal using tail
+
+- As root, dump the last 3 entries in the /etc/shadow file to the terminal using tail. 
+
+- unshadow the shadow.txt using the john tool.
+
+> ```
+> john --wordlist=/usr/share/wordlists/rockyou.txt  unshadowed.txt 
+> ```
 
 
 
