@@ -4,7 +4,9 @@
 
 💡Ok, we've exhausted our password guessing tricks and now we need to see what we can do to derive passwords from hashes that we have recovered from an exploited system.  There are several tools we can use.  This lab will continue our adventures against bios.shire.local 
 
+### [Submission](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_6.1%20Password%20Cracking%20Linux.pdf)
 
+### [Lab Doc](https://github.com/dthomsen116/SEC-335/blob/main/LabDocs/6.1%20-%20Cracking%20Linux%20Passwords%20with%20JtR%20and%20Hashcat.pdf)
 
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
@@ -35,9 +37,7 @@
 
 - use python to crack the hashes then use hashcat
 
-## [Submission]()
 
-## [Lab Doc]()
 
 
 ## Troubles Encountered
