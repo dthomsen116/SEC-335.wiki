@@ -19,6 +19,7 @@ This course covers materials related to ethical hacking. The materials are inten
 | 2-13 | Assignment 5.1 - Breaking into Kali | [5.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-5.1---Breaking-into-Kali) |
 | 2-13 | Lab 5.1 - Password Guessing | [5.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-5.1---Password-Guessing) |
 | 3-7 | Lab 6.1 - Cracking Linux Passwords with JtR and Hashcat | [6.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-6.1---Cracking-Linux-Passwords) |
+| 4-2 | Lab 9.2 - Exploiting Gloin | [9.2](https://github.com/dthomsen116/SEC-335/wiki/Lab-9.2---Exploiting-Gloin) |
 
 # Notes
 | Date | Assignment | Link |
