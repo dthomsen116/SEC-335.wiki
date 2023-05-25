@@ -19,15 +19,16 @@ This course covers materials related to ethical hacking. The materials are inten
 | 2-13 | Assignment 5.1 - Breaking into Kali | [5.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-5.1---Breaking-into-Kali) |
 | 2-13 | Lab 5.1 - Password Guessing | [5.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-5.1---Password-Guessing) |
 | 3-7 | Lab 6.1 - Cracking Linux Passwords with JtR and Hashcat | [6.1](https://github.com/dthomsen116/SEC-335/wiki/Lab-6.1---Cracking-Linux-Passwords) |
-|  | Lab 7.1 - Exploting Pippin | [7.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_7.1%20Exploiting%20Pippin-1.pdf) |
-|  | Lab 7.1 - Webshells | [7.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_7.1%20WebShells.pdf) |
-|  | Lab 8.1 - Weevely | [8.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_8.1%20-%20Weevely.pdf) |
-|  | Lab 8.2 - Reverse Shells | [8.2](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_8.2%20-%20Reverse%20Shells.pdf) |
-|  | Lab 9.1 - SQLi Review | [9.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_9.1%20SQLi%20Review.pdf) |
-|  | Lab 9.2 - Exploiting Gloin | [9.2](https://github.com/dthomsen116/SEC-335/wiki/Lab-9.2---Exploiting-Gloin) |
-|  | Nancurunir Report | [Nan.](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_Nancurunir_Reptort.pdf) |
-|  | FINAL REPORT | [Fin](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_MorriseyFINALreport.pdf) |
+| *** | Lab 7.1 - Exploting Pippin | [7.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_7.1%20Exploiting%20Pippin-1.pdf) |
+| *** | Lab 7.1 - Webshells | [7.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_7.1%20WebShells.pdf) |
+| *** | Lab 8.1 - Weevely | [8.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_8.1%20-%20Weevely.pdf) |
+| *** | Lab 8.2 - Reverse Shells | [8.2](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_8.2%20-%20Reverse%20Shells.pdf) |
+| *** | Lab 9.1 - SQLi Review | [9.1](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_9.1%20SQLi%20Review.pdf) |
+| *** | Lab 9.2 - Exploiting Gloin | [9.2](https://github.com/dthomsen116/SEC-335/wiki/Lab-9.2---Exploiting-Gloin) |
+| *** | Nancurunir Report | [Nan.](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_Nancurunir_Reptort.pdf) |
+| *** | FINAL REPORT | [Fin](https://github.com/dthomsen116/SEC-335/blob/main/SubDocs/Thomsen_MorriseyFINALreport.pdf) |
 
+*** = Put on Github during summer overhaul so I forgot the due dates. 
 
 # Notes
 | Date | Assignment | Link |
